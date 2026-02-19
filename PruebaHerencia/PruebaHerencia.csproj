@@ -43,6 +43,11 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Jerarquica\Estudiante.cs" />
+    <Compile Include="Jerarquica\Profesor.cs" />
+    <Compile Include="Multinivel\Producto.cs" />
+    <Compile Include="Multinivel\ProductoConDescuento.cs" />
+    <Compile Include="Multinivel\ProductoConIva.cs" />
     <Compile Include="Simple\Empleado.cs" />
     <Compile Include="Simple\Persona.cs" />
     <Compile Include="Program.cs" />
@@ -51,9 +56,6 @@
   <ItemGroup>
     <None Include="App.config" />
   </ItemGroup>
-  <ItemGroup>
-    <Folder Include="Jerarquica\" />
-    <Folder Include="Multinivel\" />
-  </ItemGroup>
+  <ItemGroup />
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

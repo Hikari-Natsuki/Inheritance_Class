@@ -5,10 +5,4 @@ C:\Users\Usuario\source\repos\PruebaHerencia\PruebaHerencia\obj\Debug\PruebaHere
 C:\Users\Usuario\source\repos\PruebaHerencia\PruebaHerencia\obj\Debug\PruebaHerencia.csproj.CoreCompileInputs.cache
 C:\Users\Usuario\source\repos\PruebaHerencia\PruebaHerencia\obj\Debug\PruebaHerencia.exe
 C:\Users\Usuario\source\repos\PruebaHerencia\PruebaHerencia\obj\Debug\PruebaHerencia.pdb
-C:\Users\migpl\Downloads\PASCUAL BRAVO\Semestre IV\Herramientas2\PruebaHerencia\PruebaHerencia\bin\Debug\PruebaHerencia.exe.config
-C:\Users\migpl\Downloads\PASCUAL BRAVO\Semestre IV\Herramientas2\PruebaHerencia\PruebaHerencia\bin\Debug\PruebaHerencia.exe
-C:\Users\migpl\Downloads\PASCUAL BRAVO\Semestre IV\Herramientas2\PruebaHerencia\PruebaHerencia\bin\Debug\PruebaHerencia.pdb
-C:\Users\migpl\Downloads\PASCUAL BRAVO\Semestre IV\Herramientas2\PruebaHerencia\PruebaHerencia\obj\Debug\PruebaHerencia.csproj.AssemblyReference.cache
-C:\Users\migpl\Downloads\PASCUAL BRAVO\Semestre IV\Herramientas2\PruebaHerencia\PruebaHerencia\obj\Debug\PruebaHerencia.csproj.CoreCompileInputs.cache
-C:\Users\migpl\Downloads\PASCUAL BRAVO\Semestre IV\Herramientas2\PruebaHerencia\PruebaHerencia\obj\Debug\PruebaHerencia.exe
-C:\Users\migpl\Downloads\PASCUAL BRAVO\Semestre IV\Herramientas2\PruebaHerencia\PruebaHerencia\obj\Debug\PruebaHerencia.pdb
+C:\Users\Usuario\source\repos\PruebaHerencia\PruebaHerencia\obj\Debug\PruebaHerencia.exe.config
